@@ -1,0 +1,58 @@
+{
+  "name": "replicate",
+  "owner": {
+    "name": "Replicate"
+  },
+  "description": "Claude Code marketplace federating every @amlplugins/replicate-* plugin under a single marketplace source.",
+  "plugins": [
+    {
+      "name": "replicate-collections",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/replicate-collections.git"
+      }
+    },
+    {
+      "name": "replicate-deployments",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/replicate-deployments.git"
+      }
+    },
+    {
+      "name": "replicate-files",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/replicate-files.git"
+      }
+    },
+    {
+      "name": "replicate-hardware",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/replicate-hardware.git"
+      }
+    },
+    {
+      "name": "replicate-models",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/replicate-models.git"
+      }
+    },
+    {
+      "name": "replicate-predictions",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/replicate-predictions.git"
+      }
+    },
+    {
+      "name": "replicate-trainings",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/replicate-trainings.git"
+      }
+    }
+  ]
+}
